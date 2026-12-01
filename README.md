@@ -36,5 +36,11 @@
 
 ### Неделя 4. Датафреймы pandas: заполнение пропущенных значений
 
-* Объединение датафреймов (слайды)
+* Объединение датафреймов ([слайды](https://github.com/allatambov/PyDat26/blob/main/04-%D0%9E%D0%B1%D1%8A%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86.pdf))
 * Практикум 4. Датафреймы pandas: описательные статистики и заполнение пропущенных значений ([pydat-practice04.ipynb](https://github.com/allatambov/PyDat26/blob/main/pydat-practice04.ipynb))
+* Практикум 4*. Сравнение подходов к определению выбросов. Асимметрия и эксцесс ([pydat-practice04-add.ipynb](https://github.com/allatambov/PyDat26/blob/main/pydat-practice04-add.ipynb))
+
+### Лабораторная 3. Проверка статистических гипотез
+
+* Теория для лабораторной работы: [слайды](https://github.com/allatambov/PyDat26/blob/main/05-%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%B7.pdf), практических заданий нет, см вопросы в гугл-форме ниже
+* Описание данных: пример вопросов для тренировки ([гугл-форма](https://forms.gle/9ZZnuyMnd5GxjVY87)), [ответы]
