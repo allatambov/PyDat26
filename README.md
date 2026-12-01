@@ -38,7 +38,12 @@
 
 * Объединение датафреймов ([слайды](https://github.com/allatambov/PyDat26/blob/main/04-%D0%9E%D0%B1%D1%8A%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86.pdf))
 * Практикум 4. Датафреймы pandas: описательные статистики и заполнение пропущенных значений ([pydat-practice04.ipynb](https://github.com/allatambov/PyDat26/blob/main/pydat-practice04.ipynb))
-* Практикум 4*. Сравнение подходов к определению выбросов. Асимметрия и эксцесс ([pydat-practice04-add.ipynb](https://github.com/allatambov/PyDat26/blob/main/pydat-practice04-add.ipynb))
+* Практикум 4*. Сравнение подходов к определению выбросов. Асимметрия и эксцесс ([pydat-practice04-add.ipynb](https://github.com/allatambov/PyDat26/blob/main/pydat-practice04-add.ipynb)), решения ([pydat-practice04-add-solutions.ipynb](https://github.com/allatambov/PyDat26/blob/main/pydat-practice04-add-solutions.ipynb))
+
+Дополнительно:
+
+* Асимметрия и эксцесс ([слайды](https://github.com/allatambov/PyDat26/blob/main/04-ctd-%D0%90%D1%81%D0%B8%D0%BC%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F%20%D0%B8%20%D1%8D%D0%BA%D1%81%D1%86%D0%B5%D1%81%D1%81.pdf))
+
 
 ### Лабораторная 3. Проверка статистических гипотез
 
