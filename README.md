@@ -66,3 +66,8 @@
 
 * Теория для лабораторной работы: [слайды](https://github.com/allatambov/PyDat26/blob/main/05-%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%B7.pdf), практических заданий нет, см вопросы в гугл-форме ниже
 * Описание данных: пример вопросов для тренировки ([гугл-форма](https://forms.gle/9ZZnuyMnd5GxjVY87)), [ответы]
+
+### Неделя 6. Сравнение двух групп: визуализация и проверка гипотез
+
+* Проверка статистических гипотез: часть 1 ([info-tests.ipynb](https://github.com/allatambov/PyDat26/blob/main/info-tests.ipynb))
+* Практикум 6. Сравнение двух групп: визуализация и проверка гипотез ([pydat-practice06.ipynb](https://github.com/allatambov/PyDat26/blob/main/pydat-practice06.ipynb))
