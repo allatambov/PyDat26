@@ -71,3 +71,7 @@
 
 * Проверка статистических гипотез: часть 1 ([info-tests.ipynb](https://github.com/allatambov/PyDat26/blob/main/info-tests.ipynb))
 * Практикум 6. Сравнение двух групп: визуализация и проверка гипотез ([pydat-practice06.ipynb](https://github.com/allatambov/PyDat26/blob/main/pydat-practice06.ipynb))
+* Проверка статистических гипотез: часть 2 ([info-tests2.ipynb](https://github.com/allatambov/PyDat26/blob/main/info-tests2.ipynb))
+* Практикум 7. Сравнение двух групп: проверка гипотезы о долях ([pydat-practice07.ipynb](https://github.com/allatambov/PyDat26/blob/main/pydat-practice07.ipynb))
+
+Для проверочной (суббота): [таблица](https://docs.google.com/spreadsheets/d/1mEQMNojbxlMjlxdhQAKv55tcg-r-Ecio17V4zGXT09c/edit?usp=sharing) с вариантами
