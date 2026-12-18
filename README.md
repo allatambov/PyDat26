@@ -75,3 +75,7 @@
 * Практикум 7. Сравнение двух групп: проверка гипотезы о долях ([pydat-practice07.ipynb](https://github.com/allatambov/PyDat26/blob/main/pydat-practice07.ipynb))
 
 Для проверочной (суббота): [таблица](https://docs.google.com/spreadsheets/d/1mEQMNojbxlMjlxdhQAKv55tcg-r-Ecio17V4zGXT09c/edit?usp=sharing) с вариантами
+
+### КОНТРОЛЬНАЯ РАБОТА 1
+
+[Таблица](https://docs.google.com/spreadsheets/d/1sFfEqwdXyczlPtqgIE3xV0Giibf02M8R0hPYuYxQqr4/edit?usp=sharing) с вариантами
